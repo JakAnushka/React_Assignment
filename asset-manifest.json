@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/JakAnushka/React_Assignment.git/static/css/main.f855e6bc.css",
+    "main.js": "/JakAnushka/React_Assignment.git/static/js/main.356cb088.js",
+    "static/js/453.a3fbc4b5.chunk.js": "/JakAnushka/React_Assignment.git/static/js/453.a3fbc4b5.chunk.js",
+    "static/media/logo.svg": "/JakAnushka/React_Assignment.git/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/JakAnushka/React_Assignment.git/index.html",
+    "main.f855e6bc.css.map": "/JakAnushka/React_Assignment.git/static/css/main.f855e6bc.css.map",
+    "main.356cb088.js.map": "/JakAnushka/React_Assignment.git/static/js/main.356cb088.js.map",
+    "453.a3fbc4b5.chunk.js.map": "/JakAnushka/React_Assignment.git/static/js/453.a3fbc4b5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.356cb088.js"
+  ]
+}
